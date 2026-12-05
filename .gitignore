@@ -1,0 +1,10 @@
+# Environnements virtuels Python
+venv/
+
+# Python : fichiers temporaires et caches
+__pycache__/
+
+
+# Fichiers générés par le projet (recréés par les scripts)
+database/*.npz
+results/*.csv
